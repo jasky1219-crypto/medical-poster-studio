@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local drafts (the app itself saves to localStorage; this is just safety net)
+*.local.json
+
+# Logs
+*.log
